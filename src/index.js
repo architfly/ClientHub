@@ -77,7 +77,7 @@
 
 import React, { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
-import { createBrowserRouter, RouterProvider, Navigate, Outlet, useNavigate } from 'react-router-dom';
+import { createBrowserRouter,createHashRouter, RouterProvider, Navigate, Outlet, useNavigate } from 'react-router-dom';
 import { Provider } from 'react-redux';
 import store from './store';
 import App from './App';
@@ -139,7 +139,9 @@ const ProtectedRoute = ({ element }) => {
   return isAuthenticated ? element : null;
 };
 
-const router = createBrowserRouter([
+//const router = createBrowserRouter([
+  
+const router = createHashRouter([
   { path: '/login', element: <Login /> }, // Public Route
 
   {
