@@ -59,7 +59,7 @@ export default function LoginPage() {
       Cookies.set('xdjadken', data.isMaster);
       setIsSuccess(true);
       setTimeout(() => {
-        window.location.href = '/dashboard';
+        window.location.href = '/';
       }, 1500);
     }
   }, [data, error, isLoading]);
