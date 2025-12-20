@@ -1,6 +1,5 @@
 // Newsfetch.jsx
 import { useState, useEffect } from 'react';
-
 function Newsfetch() {
   const [articles, setArticles] = useState([]);
   const API_KEY = '5cc9c49142324da19d13437e9db8b430';
